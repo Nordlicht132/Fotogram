@@ -1,0 +1,167 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    background-color: #004c1d;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/*Header Section*/
+
+header {
+    height: 80px;
+    display: flex;
+    justify-content: flex-start;
+    background-color: #00b43c2a;
+    padding: 1rem;
+    color: #ffffff;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+
+h1 {
+    font-size: 40px;
+    text-align: center;
+    padding-left: 24px;
+    margin-bottom: 0px;
+    margin-top: 18px;
+}
+
+/*Main Section*/
+
+h2 {
+    text-align: center;
+    font-size: 48px;
+    padding-top: 24px;
+    color: transparent;
+    background-size: cover;
+    background: url(./img/water.jpg);
+    background-clip: text;
+}
+
+.imgContainer {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding-top: 20px;
+    padding-right: 60px;
+    padding-left: 60px;
+    padding-bottom: 60px;
+}
+
+
+.imgContainer img {
+    object-fit: cover;
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+    margin: 10px;
+    box-shadow: 0 6px 20px 0 rgba(0, 0, 0, 0.30);
+}
+
+.imgContainer img:hover {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+dialog {
+    border: none;
+    padding: 0; 
+    border-radius: 10px;
+    max-width: 90%;
+    background: #2c9e52;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.47);
+}
+
+#dialogImage {
+    width: 450px;
+    height: 490px;
+    display: block;
+    padding: 30px;
+    object-fit: cover;
+}
+
+.dialogImgDescr{
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    text-decoration: underline;
+}
+
+.dialogBtn {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 8px;
+}
+
+.dialogBtn button{
+    margin: 10px;
+    background-color: #fffffffe;
+    color: #000000;
+    cursor: pointer;
+}
+
+.dialogCloseBtn {
+    display: flex;
+    justify-content: flex-end;
+    padding:10px;
+}
+
+.dialogCloseBtn button{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+}
+
+/*Footer Section*/
+
+footer {
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #00b43c2a;
+    padding: 1rem ;
+    color: #ffffff;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+
+.mailLogo {
+    height: 36px;
+    width: 40px;
+}
+
+/*@Media*/
+
+@media (max-width: 581px){
+    #dialogImage {width: 350px; height: 390px;}
+
+}
+
+@media (max-width: 574px){
+    h2 {font-size: 26px};
+    .mailLogo {height: 26px; width: 30px;}
+    .footerSocialLogo {height: 30px; width: 30px; padding-top: 10px;}
+    .footerDescr {display: none;}
+}
+
+@media (max-width: 470px){
+    #dialogImage {width: 300px; height: 340px;}
+    .dialogImgDescr {font-size: 16px;}
+
+}
+
+@media (max-width: 415px){
+    #dialogImage {width: 214px; height: 264px;}
+
+}

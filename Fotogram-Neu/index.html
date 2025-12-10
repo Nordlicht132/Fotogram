@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DialogTest</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" href="./img/favicon.svg">
+</head>
+
+<body onload="init()">
+        <header>
+            <img src="./img/favicon.png" alt="Fotogram Logo">
+            <h1 id="focusShift" tabindex="-1">Fotogram</h1>
+        </header>
+
+        <main>
+            <h2>Meine Reise von Dänemark durch Schweden</h2>
+            <section id="imgContent" class="imgContainer"></section>
+        </main>
+
+        <footer>
+            <img src="./img/favicon.png" alt="Fotogram Logo">
+            <p class="footerDescr">Designed by Nico Neumann</p>
+            <div class="socialLogo">
+                <a href="https://www.instagram.de">
+                    <img class="footerSocialLogo" src="./img/instagram_logo.svg" alt="Instagram Logo">
+                </a>
+                <a href="https://www.facebook.de">
+                    <img class="footerSocialLogo" src="./img/facebook_logo.svg" alt="Facebook Logo">
+                </a>
+                <a href="mailto:niconeumann91@gmx.de">
+                    <img class="mailLogo" src="./img/mail.png" alt="EMail Logo">
+                </a>
+            </div>
+        </footer>
+
+        <dialog onclick="closeDialog()" id="lightbox" class="dialogLightbox">
+            <div onclick="bodyClick(event)">
+                <div class="dialogCloseBtn">
+                    <button aria-label="Close Dialog" onclick="closeDialog()" tabindex="0">X</button>
+                </div>
+                <div class="dialogImgDescr" id="imgCaption"></div>
+                <img id="dialogImage" aria-haspopup="dialog" aria-controls="lightbox" tabindex="0" src="" alt="">
+                <div class="dialogBtn">
+                    <button id="prevBtn" onclick="prevImage()" tabindex="0">&#10094;</button>
+                    <button id="nextBtn" onclick="nextImage()" tabindex="0">&#10095;</button>
+                </div>
+            </div>
+        </dialog>
+</body>
+<script src="./script.js"></script>
+
+</html>
+
